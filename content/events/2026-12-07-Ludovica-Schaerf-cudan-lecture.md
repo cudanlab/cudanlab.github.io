@@ -3,14 +3,14 @@ bookHidden: true
 
 title: "Ludovica Schaerf – CUDAN Lecture"
 event:
-  start: 2026-12-14T16:00:00-00:00
-  end: 2026-12-14T18:00:00-00:00
+  start: 2026-12-07T16:00:00-00:00
+  end: 2026-12-07T18:00:00-00:00
   
 
 
 ---
 
-**When:** 2026-12-14 16:00-18:00 (Tallinn time)   
+**When:** 2026-12-07 16:00-18:00 (Tallinn time)   
 **Where:** A108 & online  
 
 The event is public via zoom:   
