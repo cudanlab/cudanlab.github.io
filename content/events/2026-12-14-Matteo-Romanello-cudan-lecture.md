@@ -25,7 +25,7 @@ Odoma (Lausanne), ETH Zurich, and the University of Zurich, Switzerland
 ***Lecture title***  
 **Asking the Graph: Agentic Question Answering over Cultural Heritage Knowledge Graphs.**    
 
-***Abstract:***  
+***Abstract***  
 Knowledge graphs are becoming a standard way to publish cultural heritage and humanities data. Few of their potential users can write SPARQL, though. LLM agents promise natural-language access, but every graph has its own modelling choices and gaps, and a fluent answer can rest on a plausible but wrong query. This talk presents our approach to question answering over knowledge graphs, which rests on three parts. EXYGEN describes and samples graphs at scale, giving a language model the metadata it needs to make sense of an unfamiliar graph. Two agents build on it: the Quagga Agent, developed in the Horizon Europe project GRAPHIA, and GraphChat. Quagga, our benchmark, covers more than fifteen humanities and social science graphs, with questions in more than eleven languages, and scores systems by executing their queries. Taken together, these parts show what it takes for an agent to "understand" a graph and which challenges remain open.  
 
 ***Website***  
