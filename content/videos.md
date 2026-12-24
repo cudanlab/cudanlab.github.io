@@ -17,13 +17,13 @@ Video recordings of the 2023 CUDAN conference contributions are directly availab
 
 ## 2026 Fall Seminars
 
-**[Matteo Romanello](https://mromanello.github.io/)**: **Agentic Question-Answering over Knowledge Graphs.** *CUDAN Open Lab Seminar* (2026-12-14) [VIDEO](https://youtu.be/ilaGqR8Sy6U) [DETAILS](https://cudan.tlu.ee/events/2026-12-14-Matteo-Romanello-cudan-lecture/) 
+**[Matteo Romanello](https://mromanello.github.io/)**: **Agentic Question Answering over Cultural Heritage Knowledge Graphs.** *CUDAN Open Lab Seminar* (2026-12-14) [VIDEO](https://youtu.be/ilaGqR8Sy6U) [DETAILS](https://cudan.tlu.ee/events/2026-12-14-Matteo-Romanello-cudan-lecture/) 
 
-**[Ludovica Schaerf](https://ludovicaschaerf.github.io/portfolio/)**: **Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations.** *CUDAN Open Lab Seminar* (2026-12-07) [VIDEO](https://youtu.be/J7VphpAgntg) [DETAILS](https://cudan.tlu.ee/events/2026-12-07-Ludovica-Schaerf-cudan-lecture/) 
+**[Ludovica Schaerf](https://ludovicaschaerf.github.io/portfolio/)**: **Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations – the long story.** *CUDAN Open Lab Seminar* (2026-12-07) [VIDEO](https://youtu.be/J7VphpAgntg) [DETAILS](https://cudan.tlu.ee/events/2026-12-07-Ludovica-Schaerf-cudan-lecture/) 
 
-**[Jin Kim, Byunghwee Lee, Taekho You, Jinhyuk Yun](https://www.pnas.org/doi/10.1073/pnas.2517969123)**: **Context-aware multimodal AI navigates hidden pathways in five centuries of art evolution.** *CUDAN Open Lab Seminar* (2026-11-30) [VIDEO](https://youtu.be/woy12UQ89Jg) [DETAILS](https://cudan.tlu.ee/events/2026-11-30-Kim-Lee-You-Yun-cudan-lecture/) 
+**[Jin Kim, Byunghwee Lee, Taekho You, Jinhyuk Yun](https://www.pnas.org/doi/10.1073/pnas.2517969123)**: **Art Through the Lens of Data Science: From Big Data to Human-AI Mixed Society.** *CUDAN Open Lab Seminar* (2026-11-30) [VIDEO](https://youtu.be/woy12UQ89Jg) [DETAILS](https://cudan.tlu.ee/events/2026-11-30-Kim-Lee-You-Yun-cudan-lecture/) 
 
-**[Ian Johnson](https://enjalot.substack.com/)**: **Latent Interfaces.** *CUDAN Open Lab Seminar* (2026-11-23) [VIDEO](https://youtu.be/6Z0q204JmyA) [DETAILS](https://cudan.tlu.ee/events/2026-11-23-Ian-Johnson-cudan-lecture/) 
+**[Ian Johnson](https://enjalot.substack.com/)**: **Latent Interfaces: Building Data Instruments.** *CUDAN Open Lab Seminar* (2026-11-23) [VIDEO](https://youtu.be/6Z0q204JmyA) [DETAILS](https://cudan.tlu.ee/events/2026-11-23-Ian-Johnson-cudan-lecture/) 
 
 **[Ross Purves](https://user.geo.uzh.ch/rpurve/)**: **Place, Landscape and Language.** *CUDAN Open Lab Seminar* (2026-11-16) [VIDEO](https://youtu.be/ysUcJppfesw) [DETAILS](https://cudan.tlu.ee/events/2026-11-16-Ross-Purves-cudan-lecture/) 
 
