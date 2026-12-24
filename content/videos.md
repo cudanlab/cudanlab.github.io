@@ -13,23 +13,23 @@ Less than a handful of Open Lab Seminar sessions have not been recorded, upon re
 
 Video recordings of the 2023 CUDAN conference contributions are directly available via the conference page, now including direct links from individual contributions in the updated [conference schedule](https://cudan.tlu.ee/conference/).
 
+> The 2027 Spring Seminars, running from February to May will be announced in the [event section](https://cudan.tlu.ee/events/) of this website. Session recordings will be published in the [@CUDANLab youtube channel](https://www.youtube.com/@CUDANLab/videos) and listed here for the record.
+
 ## 2026 Fall Seminars
 
-> The 2026 Fall Seminars, running from September to December will be announced in the [event section](https://cudan.tlu.ee/events/) of this website. Session recordings will be published in the [@CUDANLab youtube channel](https://www.youtube.com/@CUDANLab/videos) and listed here for the record.
+**[Matteo Romanello](https://mromanello.github.io/)**: **Agentic Question-Answering over Knowledge Graphs.** *CUDAN Open Lab Seminar* (2026-12-14) [VIDEO](https://youtu.be/ilaGqR8Sy6U) [DETAILS](https://cudan.tlu.ee/events/2026-12-14-Matteo-Romanello-cudan-lecture/) 
 
-**[Matteo Romanello](https://mromanello.github.io/)**: **Agentic Question-Answering over Knowledge Graphs.** *CUDAN Open Lab Seminar* (2026-12-14)  [DETAILS](https://cudan.tlu.ee/events/2026-12-14-Matteo-Romanello-cudan-lecture/) 
+**[Ludovica Schaerf](https://ludovicaschaerf.github.io/portfolio/)**: **Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations.** *CUDAN Open Lab Seminar* (2026-12-07) [VIDEO](https://youtu.be/J7VphpAgntg) [DETAILS](https://cudan.tlu.ee/events/2026-12-07-Ludovica-Schaerf-cudan-lecture/) 
 
-**[Ludovica Schaerf](https://ludovicaschaerf.github.io/portfolio/)**: **Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations.** *CUDAN Open Lab Seminar* (2026-12-07)  [DETAILS](https://cudan.tlu.ee/events/2026-12-07-Ludovica-Schaerf-cudan-lecture/) 
+**[Jin Kim, Byunghwee Lee, Taekho You, Jinhyuk Yun](https://www.pnas.org/doi/10.1073/pnas.2517969123)**: **Context-aware multimodal AI navigates hidden pathways in five centuries of art evolution.** *CUDAN Open Lab Seminar* (2026-11-30) [VIDEO](https://youtu.be/woy12UQ89Jg) [DETAILS](https://cudan.tlu.ee/events/2026-11-30-Kim-Lee-You-Yun-cudan-lecture/) 
 
-**[Jin Kim, Byunghwee Lee, Taekho You, Jinhyuk Yun](https://www.pnas.org/doi/10.1073/pnas.2517969123)**: **Context-aware multimodal AI navigates hidden pathways in five centuries of art evolution.** *CUDAN Open Lab Seminar* (2026-11-30)  [DETAILS](https://cudan.tlu.ee/events/2026-11-30-Kim-Lee-You-Yun-cudan-lecture/) 
+**[Ian Johnson](https://enjalot.substack.com/)**: **Latent Interfaces.** *CUDAN Open Lab Seminar* (2026-11-23) [VIDEO](https://youtu.be/6Z0q204JmyA) [DETAILS](https://cudan.tlu.ee/events/2026-11-23-Ian-Johnson-cudan-lecture/) 
 
-**[Ian Johnson](https://enjalot.substack.com/)**: **Latent Interfaces.** *CUDAN Open Lab Seminar* (2026-11-23)  [DETAILS](https://cudan.tlu.ee/events/2026-11-23-Ian-Johnson-cudan-lecture/) 
+**[Ross Purves](https://user.geo.uzh.ch/rpurve/)**: **Place, Landscape and Language.** *CUDAN Open Lab Seminar* (2026-11-16) [VIDEO](https://youtu.be/ysUcJppfesw) [DETAILS](https://cudan.tlu.ee/events/2026-11-16-Ross-Purves-cudan-lecture/) 
 
-**[Ross Purves](https://user.geo.uzh.ch/rpurve/)**: **Place, Landscape and Language.** *CUDAN Open Lab Seminar* (2026-11-16)  [DETAILS](https://cudan.tlu.ee/events/2026-11-16-Ross-Purves-cudan-lecture/) 
+**[Max Falkenberg](https://www.maxfalkenberg.com/)**: **Mapping Country-Level Issue Alignment Across Contested and Consensus Topics.** *CUDAN Open Lab Seminar* (2026-11-09) [VIDEO](https://youtu.be/jDrNilvHTF0) [DETAILS](https://cudan.tlu.ee/events/2026-11-09-Max-Falkenberg-cudan-lecture/) 
 
-**[Max Falkenberg](https://www.maxfalkenberg.com/)**: **Mapping Country-Level Issue Alignment Across Contested and Consensus Topics.** *CUDAN Open Lab Seminar* (2026-11-09)  [DETAILS](https://cudan.tlu.ee/events/2026-11-09-Max-Falkenberg-cudan-lecture/) 
-
-**[Maria Antoniak](https://maria-antoniak.github.io/)**: **In the Garden of Forking Paths: Mapping and Making Sense of Storytelling at Scale.** *CUDAN Open Lab Seminar* (2026-10-19)  [DETAILS](https://cudan.tlu.ee/events/2026-10-19-Maria-Antoniak-cudan-lecture/) 
+**[Maria Antoniak](https://maria-antoniak.github.io/)**: **In the Garden of Forking Paths: Mapping and Making Sense of Storytelling at Scale.** *CUDAN Open Lab Seminar* (2026-10-19) [VIDEO](https://youtu.be/fXMEuOgfBiQ) [DETAILS](https://cudan.tlu.ee/events/2026-10-19-Maria-Antoniak-cudan-lecture/) 
 
 **[Francis Heylighen](https://pespmc1.vub.ac.be/HEYL.html)**: **Stigmergy and collective intelligence: coordination without control.** *CUDAN Open Lab Seminar* (2026-10-12) [VIDEO](https://youtu.be/91Ph63q3nPw) [DETAILS](https://cudan.tlu.ee/events/2026-10-12-Francis-Heylighen-cudan-lecture/)  
 
